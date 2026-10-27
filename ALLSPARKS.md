@@ -20,7 +20,7 @@ Upstream docs: [pedropathing.com](https://pedropathing.com/). Official repo: [Pe
 - `FollowerBuilder` (TeamCode constructs `Follower(localizer, drivetrain, algorithm)`)
 - `.setUnits(...)` / `PedroUnits` (TeamCode paths are inches)
 - 2.2 `Tuning.java` menu (TeamCode ships a slim localization stick test)
-- Pinpoint / OTOS TeamCode wiring if the shop later mounts those sensors
+- OTOS TeamCode wiring if the shop later mounts that sensor. Pinpoint is `TeamCode` `Constants.PINPOINT`
 
 ## PULSE
 
