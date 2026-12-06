@@ -27,6 +27,6 @@ TeamCode still needs an explicit `:core` jar on the APK (AGP does not dex the ja
 
 ## Still later
 
-- Vendor official Pedro 3 autotune Procedures when `com.pedropathing.tuning` is in the includeBuild
+- Foresight placeholders stay until a floor run of AutoTune is pasted into `Constants`
 - Replace Foresight placeholders from floor tuners
 - Pinpoint / OTOS if the shop adds those sensors
